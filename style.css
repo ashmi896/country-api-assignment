@@ -1,0 +1,61 @@
+body{
+font-family: Arial;
+background:#f3f3f3;
+margin:0;
+}
+
+.container{
+width:900px;
+margin:auto;
+}
+
+h1{
+margin-top:20px;
+}
+
+#search{
+width:100%;
+padding:12px;
+margin:20px 0;
+font-size:16px;
+}
+
+.countryCard{
+display:flex;
+background:white;
+margin-bottom:20px;
+padding:15px;
+border-radius:6px;
+box-shadow:0 2px 6px rgba(0,0,0,0.2);
+}
+
+.flag{
+width:150px;
+margin-right:20px;
+}
+
+.flag img{
+width:100%;
+}
+
+.info{
+flex:1;
+}
+
+.buttons{
+margin-top:10px;
+}
+
+button{
+padding:8px 16px;
+margin-right:10px;
+border:2px solid blue;
+background:white;
+color:blue;
+cursor:pointer;
+}
+
+button:hover{
+background:blue;
+color:white;
+}
